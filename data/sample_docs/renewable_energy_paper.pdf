@@ -1,0 +1,107 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /Resources << /Font << /F1 5 0 R >> >> /MediaBox [0 0 612 792] /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 2603 >>
+stream
+BT
+/F1 11 Tf
+12 TL
+50 760 Td
+(Advances in Renewable Energy Storage: A Research Summary) Tj
+T*
+() Tj
+T*
+(Abstract. Grid-scale energy storage is a critical enabling technology for the continued) Tj
+T*
+(expansion of variable renewable energy sources such as solar and wind. This summary reviews) Tj
+T*
+(recent advances in lithium-ion, flow battery, and thermal storage technologies, and) Tj
+T*
+(discusses their implications for grid reliability and decarbonization strategy.) Tj
+T*
+() Tj
+T*
+(1. Introduction. As solar and wind capacity has grown, the variability of these sources has) Tj
+T*
+(created new challenges for grid operators seeking to maintain reliability while reducing) Tj
+T*
+(reliance on fossil-fuel peaking plants. Energy storage systems address this variability by) Tj
+T*
+(shifting generation to periods of higher demand.) Tj
+T*
+() Tj
+T*
+(2. Lithium-Ion Storage. Lithium-ion battery costs have fallen by roughly 89 percent between) Tj
+T*
+(2010 and 2023, driven primarily by manufacturing scale in the electric vehicle industry.) Tj
+T*
+(Grid-scale lithium-ion deployments now provide multi-hour storage duration and fast response) Tj
+T*
+(times suitable for frequency regulation as well as peak shaving.) Tj
+T*
+() Tj
+T*
+(3. Flow Batteries. Vanadium redox flow batteries offer longer cycle life and better) Tj
+T*
+(suitability for long-duration storage \(eight or more hours\) compared with lithium-ion,) Tj
+T*
+(though at higher upfront capital cost per kilowatt-hour. Flow batteries are increasingly) Tj
+T*
+(deployed alongside solar farms that require extended evening discharge.) Tj
+T*
+() Tj
+T*
+(4. Thermal Storage. Molten-salt and other thermal storage systems, often paired with) Tj
+T*
+(concentrated solar power plants, can provide many hours of dispatchable capacity and are) Tj
+T*
+(particularly cost-effective at very large scale, though siting requirements are more) Tj
+T*
+(restrictive than for battery systems.) Tj
+T*
+() Tj
+T*
+(5. Grid Integration Findings. Studies consistently find that combining diverse storage) Tj
+T*
+(durations \(short-duration lithium-ion for frequency response, medium-duration flow) Tj
+T*
+(batteries, and long-duration thermal storage\) produces more resilient and cost-effective) Tj
+T*
+(grids than relying on a single storage technology.) Tj
+T*
+() Tj
+T*
+(6. Conclusion. Continued cost declines across all three storage categories, combined with) Tj
+T*
+(supportive policy frameworks, are expected to make storage-backed renewable generation cost-) Tj
+T*
+(competitive with fossil fuel generation in most major markets before the end of the decade.) Tj
+T*
+() Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002896 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2966
+%%EOF

@@ -1,0 +1,26 @@
+[
+  {
+    "query": "What is retrieval-augmented generation and why is hybrid retrieval used?",
+    "relevant_doc_ids": ["ai_research_overview"]
+  },
+  {
+    "query": "How much have lithium-ion battery costs fallen and what is flow battery storage used for?",
+    "relevant_doc_ids": ["renewable_energy_paper"]
+  },
+  {
+    "query": "What are the recommended steps for organizations responding to climate change?",
+    "relevant_doc_ids": ["climate_change_report"]
+  },
+  {
+    "query": "Which region had the fastest year over year revenue growth in the quarterly business review?",
+    "relevant_doc_ids": ["quarterly_business_review"]
+  },
+  {
+    "query": "What does a critic agent do in a multi-agent AI research system?",
+    "relevant_doc_ids": ["ai_research_overview"]
+  },
+  {
+    "query": "What is the average revenue across regions in the company financials dataset?",
+    "relevant_doc_ids": ["company_financials_summary"]
+  }
+]
