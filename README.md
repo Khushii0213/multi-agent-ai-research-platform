@@ -1,5 +1,7 @@
 # Multi-Agent AI Research & Decision Intelligence Platform
 
+[**Live demo on Vercel**](https://multi-agent-research-brown.vercel.app/) · Ask questions about the sample documents and explore citations, agent traces, and evaluation results.
+
 A fully runnable, multi-agent Retrieval-Augmented Generation (RAG) platform for
 research and decision support. It combines hybrid (BM25 + vector) retrieval,
 reranking, six specialized agents, tool calling, citation generation, claim
